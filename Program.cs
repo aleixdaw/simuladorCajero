@@ -4,7 +4,7 @@ int intentosMax = 3;
 int intentos = 0;
 
 Console.Write("Introduce el PIN: ");
-    string pinIntroducido = Console.ReadLine();
+    string pinIntroducido = (Console.ReadLine() ?? "");
 
 if (pinIntroducido != pin)
 {
